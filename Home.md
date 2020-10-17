@@ -50,7 +50,7 @@ The secuirity requirements are classified under six categories:
 1. Confidentiality
    - The passwords of the users must not be exposed for third parties.
 1. Integrity 
-    - Only the administrator users can modify the content on the service.
+    - Only the administrator users can delete or modify content on the service.
     - Only registered users can share content through the service.
 1. Availability
     - *There are no availability requirements.*
@@ -60,7 +60,7 @@ The secuirity requirements are classified under six categories:
    - The administrator users are configured directly in the database.
 1. Authorization
    - The users must be authenticated to perform the following tasks: browse, upload, preview and download CAFF files, create comments.
-   - Only the administrator users can modify the user uploaded content.
+   - Only the administrator users can delete the uploaded CAFF files and modify or delete the comments.
 1. Auditing
    - *There are no auditing requirements.*
 
@@ -88,12 +88,13 @@ Based on the security requirements and objectives, the initial system design can
   - An attacker tries to manipulate an authentication response.
   - An attacker tries to manipulate the data in the `Content Database`.
 - Repudiation
+    - *No risks identified*
 - Information disclosure
   - An attacker leaks the password database.
 - Denial of service
   - Every component is susceptible to DoS.
 - Elevation of privilege
-  - A user tries to gain administrator access.
+  - A user tries to gain administrator privileges.
 
 #### Countermeasures
 - A password based authentication method is implemented.
