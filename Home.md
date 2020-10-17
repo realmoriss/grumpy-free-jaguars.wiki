@@ -33,13 +33,13 @@ Based on the functional requirements, the following user types and use cases can
   
 The user types and the use cases can be presented in a use case diagram:
 
-![CAFF Webshop use cases](img/usecases.png)
+![CAFF Webshop use cases](img/system_plan/usecases.png)
 *CAFF Webshop use cases*
 
 ### Target of evaluation
 Based on the functional requirements an initial system design can be constructed. The service is represented as `CAFF Webshop` which serves the different users.The login information for the users are stored in the `User Database`. The comments and CAFF files are stored in the `Content Database`. Since the intentions of the users can't be trusted the trust boundary is marked with red dashed lines in the figure.
 
-![Initial system design](img/dataflow.png)
+![Initial system design](img/system_plan/dataflow.png)
 *Initial system design*
 
 ### Security requirements and objectives
@@ -70,7 +70,7 @@ The security objectives can be summarized as the following:
 ### Threat assessment
 Based on the security requirements and objectives, the initial system design can be refined to resolve all requirements.
 
-![Refined system design](img/dataflow_extended.png)
+![Refined system design](img/system_plan/dataflow_extended.png)
 *Refined system design*
 
 ### Risk assessment and countermeasures
