@@ -5,14 +5,15 @@ The product is an open source online service which stores user generated content
 ## Requirements
 ### Functional requirements
 The customer has the following functional requirements for the product:
-* Users should be able to register and log in.
-* Users should upload, download and browse CAFF files.
-* Users should comment on CAFF files.
-* Special users with administrator priviliges should exist and only the administrators should delete and modify the stored content.
-* The store should be able to parse CAFF files.
-* The CAFF parser should be implemented in C/C++ language for performance reasons.
-* A preview must be generated and presented for the CAFF files in the webshop.
-* A web/mobile client application must be created for the end users.
+* Users shall be able to register and log in.
+* Users shall upload, download and browse CAFF files.
+* Users shall comment on CAFF files.
+* Special users with administrator priviliges shall exist.
+* Administrators shall delete and modify the stored content.
+* The store shall be able to parse CAFF files.
+* The CAFF parser shall be implemented in C/C++ language for performance reasons.
+* A preview shall be generated and presented for the CAFF files in the webshop.
+* A web/mobile client application shall be created for the end users.
 
 ### Use cases
 Based on the functional requirements, the following user types and use cases can be defined:
