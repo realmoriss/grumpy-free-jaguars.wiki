@@ -122,3 +122,19 @@ Below is a complete overview of all components with UMLsec notation:
 ![Component diagram with UMLsec extensions](img/system_plan/component.png)
 
 ## Testing framework
+
+### Security testing
+
+We assume that attackers can potentially reach the system via the Internet, and they will use its endpoints to send malicious input. Therefore, we need to scan the APIs shown above for vulnerabilities, and, being written in a memory-unsafe language, we will pay more attention on the CAFF parser component.
+
+To discover vulnerabilities in our web application (and the server, too) we will run
+- Arachni (or a similar automatic vulnerability scanner)
+- sqlmap (to find DB management issues)
+
+To discover low-level problems in the CAFF parser, we will also use
+- AFL (American Fuzzy Loop, to test it on several inputs)
+- valgrind
+
+### Traditional testing
+
+We also plan to create unit tests for our would-be classes to reveal further errors.
