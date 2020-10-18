@@ -167,3 +167,5 @@ To discover low-level problems in the CAFF parser, we will also use
 ### Traditional testing
 
 We also plan to create unit tests for our would-be classes to reveal further errors.
+- For the CAFF parser, we will take advantage of the Google Test tool
+- As we plan to write the server in Go, we will use its built-in testing package.
